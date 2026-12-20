@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Balance</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Bank Management System</h1>
+        <p>Account Balance</p>
+    </header>
+
+    <main class="home-container">
+        <h2>Your Account Details</h2>
+
+        <p>
+            Account Number:
+            <strong>{{ account.account_number }}</strong>
+        </p>
+
+        <h2>
+            Available Balance:
+            ₹{{ account.balance }}
+        </h2>
+
+        <a href="/dashboard">Back to Dashboard</a>
+    </main>
+
+</body>
+</html>

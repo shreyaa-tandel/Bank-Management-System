@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Bank Account</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Bank Management System</h1>
+        <p>Create Your Bank Account</p>
+    </header>
+
+    <main class="home-container">
+
+        <h2>Open New Account</h2>
+
+        <p>Click below to create your bank account.</p>
+
+        <form method="POST" action="/create-account">
+
+            <button type="submit" class="btn">
+                Create Bank Account
+            </button>
+
+        </form>
+
+        <a href="/dashboard">Back to Dashboard</a>
+
+    </main>
+
+</body>
+</html>

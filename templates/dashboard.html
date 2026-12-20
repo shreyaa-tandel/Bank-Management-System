@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Bank Management System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Bank Management System</h1>
+        <p>Welcome, {{ session['user_name'] }}!</p>
+    </header>
+
+    <main class="home-container">
+
+        <h2>Your Banking Dashboard</h2>
+
+        <p>Manage your bank account easily from here.</p>
+
+        <div class="buttons">
+            <a href="/create-account" class="btn">Create Bank Account</a>
+            <a href="/deposit" class="btn">Deposit Money</a>
+            <a href="/withdraw" class="btn">Withdraw Money</a>
+            <a href="/balance" class="btn">Check Balance</a>
+            <a href="/transactions" class="btn">Transaction History</a>
+        </div>
+
+        <br>
+
+        <a href="/logout">Logout</a>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Bank Management System | Educational Project</p>
+    </footer>
+
+</body>
+</html>

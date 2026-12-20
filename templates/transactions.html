@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Bank Management System</h1>
+        <p>Transaction History</p>
+    </header>
+
+    <main class="home-container">
+        <h2>Your Transactions</h2>
+
+        {% if transactions %}
+
+        <table border="1" cellpadding="10" cellspacing="0" width="100%">
+            <tr>
+                <th>Transaction Type</th>
+                <th>Amount</th>
+                <th>Date</th>
+            </tr>
+
+            {% for transaction in transactions %}
+            <tr>
+                <td>{{ transaction.transaction_type }}</td>
+                <td>₹{{ transaction.amount }}</td>
+                <td>{{ transaction.transaction_date }}</td>
+            </tr>
+            {% endfor %}
+
+        </table>
+
+        {% else %}
+
+        <p>No transactions found.</p>
+
+        {% endif %}
+
+        <br>
+        <a href="/dashboard">Back to Dashboard</a>
+
+    </main>
+
+</body>
+</html>
